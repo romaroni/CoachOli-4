@@ -1,0 +1,140 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Stride Olivia coach review v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "packageType",
+    "id",
+    "createdAt",
+    "coachName",
+    "objectives",
+    "performanceSummary",
+    "sessions",
+    "appFeedback"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "packageType": {
+      "const": "stride.coach-review"
+    },
+    "id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "createdAt": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|[+-][0-9]{2}:[0-9]{2})$"
+    },
+    "coachName": {
+      "type": "string",
+      "maxLength": 120,
+      "minLength": 1
+    },
+    "goal": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "title",
+            "targetDate",
+            "distanceKM"
+          ],
+          "properties": {
+            "title": {
+              "type": "string",
+              "maxLength": 200,
+              "minLength": 1
+            },
+            "targetDate": {
+              "type": "string",
+              "format": "date-time",
+              "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|[+-][0-9]{2}:[0-9]{2})$"
+            },
+            "distanceKM": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "maximum": 1000
+            }
+          }
+        }
+      ]
+    },
+    "objectives": {
+      "type": "array",
+      "maxItems": 30,
+      "items": {
+        "type": "string",
+        "maxLength": 500,
+        "minLength": 1
+      }
+    },
+    "performanceSummary": {
+      "type": "string",
+      "maxLength": 10000
+    },
+    "sessions": {
+      "type": "array",
+      "maxItems": 500,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "runID",
+          "assessment"
+        ],
+        "properties": {
+          "runID": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "assessment": {
+            "type": "string",
+            "maxLength": 5000,
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "appFeedback": {
+      "type": "array",
+      "maxItems": 100,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "title",
+          "details",
+          "priority"
+        ],
+        "properties": {
+          "title": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1
+          },
+          "details": {
+            "type": "string",
+            "maxLength": 5000,
+            "minLength": 1
+          },
+          "priority": {
+            "enum": [
+              "high",
+              "medium",
+              "low"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

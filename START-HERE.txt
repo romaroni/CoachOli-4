@@ -1,0 +1,21 @@
+Coach Oli 0.14.0 (24): Apple Health recovery and history. Read APPLE_HEALTH_RECOVERY.md first.
+
+SIGNING: you switched to romaroni@mac.com; its Team ID has not been provided here. This source retains the last known ID VX97R2LJGS. Select/keep the SAME Team as your currently installed app before updating. Do not delete the app again.
+
+Read HEART_RATE_STREAM.md for the new Watch-to-phone measurement series, active-window aggregation and Health comparison limits. Update BOTH phone and Watch. Native compilation and physical acceptance remain pending.
+
+Coach Oli 0.14.0 (24) — dark mode only
+
+Open Stride.xcodeproj. Choose the Stride scheme and your physical iPhone, then Run. The installed app is named Coach Oli. Do not choose the liveactivity extension scheme for normal app use.
+
+Config.xcconfig retains your existing bundle identifier and Team VX97R2LJGS for all targets. Install over your existing app; do not delete it, to preserve history. Apple signing/account permissions still apply. This release does not claim to fix the separate Watch integrity/provisioning error.
+
+For Watch, choose StrideWatch and your paired physical Watch after installing the phone app. Do not choose a Watch simulator when installing on your actual Watch.
+
+This update applies Olivia’s Dec 5 copy/asset pass. The supplied finish-photo slot is ready but the photograph has not arrived; no substitute was selected. Intro/outro video integration remains a separate track.
+
+This update adds a dark dashboard, compact active-run screen, approved Olivia artwork/avatar, optional briefing media and imported coach messages. Existing packages and stored data remain compatible.
+
+Read COACH_OLI_RELEASE.md for behavior and limits, and DEVICE_TEST_CHECKLIST.md before relying on the release for a run. Artifact/schema checks passed; native Swift compilation and device testing have not run in this Linux environment.
+
+Olivia's updated handoff: MUSE_PROMPT.md, SESSION_PACKAGE_SPEC.md, PLAN_IMPORT_SPEC.md, COACH_REVIEW_SPEC.md, COACH_MESSAGE_SPEC.md, RUN_METRICS_SPEC.md and Examples/*.schema.json. Existing stride.* contract names are intentional.

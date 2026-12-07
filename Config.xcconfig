@@ -1,0 +1,9 @@
+// Set this to the bundle identifier of your installed iPhone Stride app.
+// Both the iPhone and Watch identifiers derive from this one value.
+STRIDE_BUNDLE_IDENTIFIER = personal.running.Stride
+
+// Run python3 Scripts/setup_signing.py on your Mac to populate DEVELOPMENT_TEAM.
+// It reads the Team ID from your existing signed Stride app for Rodrigo Maroni.
+
+// Preserved from the uploaded signed project: Rodrigo Maroni (Personal Team).
+DEVELOPMENT_TEAM = VX97R2LJGS

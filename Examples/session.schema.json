@@ -1,0 +1,198 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Coach Oli session package v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "packageType",
+    "packageID",
+    "session",
+    "audio"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "packageType": {
+      "const": "stride.session"
+    },
+    "packageID": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "session": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "scheduledDate",
+        "environment",
+        "notes",
+        "blocks"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scheduledDate": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|[+-][0-9]{2}:[0-9]{2})$"
+        },
+        "environment": {
+          "enum": [
+            "outdoor",
+            "treadmill"
+          ]
+        },
+        "notes": {
+          "type": "string"
+        },
+        "blocks": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 200,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "title",
+              "instruction"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "format": "uuid"
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1
+              },
+              "instruction": {
+                "type": "string"
+              },
+              "durationSeconds": {
+                "type": "number",
+                "minimum": 5,
+                "maximum": 86400
+              },
+              "distanceMeters": {
+                "type": "number",
+                "minimum": 10,
+                "maximum": 100000
+              },
+              "audioID": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "uuid"
+              },
+              "activity": {
+                "enum": [
+                  "run",
+                  "walk",
+                  "warmup",
+                  "cooldown",
+                  "other",
+                  null
+                ]
+              },
+              "phase": {
+                "enum": [
+                  "warmup",
+                  "main",
+                  "cooldown",
+                  null
+                ]
+              }
+            },
+            "oneOf": [
+              {
+                "required": [
+                  "durationSeconds"
+                ],
+                "not": {
+                  "required": [
+                    "distanceMeters"
+                  ]
+                }
+              },
+              {
+                "required": [
+                  "distanceMeters"
+                ],
+                "not": {
+                  "required": [
+                    "durationSeconds"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "plannedStartTime": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$",
+          "description": "Optional local wall clock HH:mm; scheduledDate remains the training date. No reminder is scheduled."
+        },
+        "briefingAudio": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "maxLength": 240,
+          "description": "Optional filename or audio/ path matching an entry in the package audio array."
+        },
+        "briefingAudioID": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uuid",
+          "description": "Resolved library reference, remapped on package import."
+        }
+      }
+    },
+    "audio": {
+      "type": "array",
+      "maxItems": 80,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name",
+          "path"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "path": {
+            "type": "string",
+            "maxLength": 240,
+            "pattern": "^audio/[A-Za-z0-9._/-]+\\.(mp3|m4a|wav|caf|aiff|aif)$"
+          }
+        }
+      }
+    }
+  }
+}

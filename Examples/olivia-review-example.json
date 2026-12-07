@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "packageType": "stride.coach-review",
+  "id": "00000000-0000-0000-0000-000000000021",
+  "createdAt": "2026-01-01T12:00:00Z",
+  "coachName": "Olivia",
+  "goal": null,
+  "objectives": [
+    "Confirm the goal and target date before planning."
+  ],
+  "performanceSummary": "Example only: no actual run records were supplied, so performance cannot be assessed.",
+  "sessions": [],
+  "appFeedback": []
+}

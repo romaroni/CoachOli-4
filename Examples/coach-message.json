@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "packageType": "stride.coach-message",
+  "packageID": "82d0cf6d-94fc-4ed9-b254-817a5aa6f540",
+  "message": {
+    "id": "f51537e1-03e8-4084-bc68-a7bc61cd211e",
+    "createdAt": "2026-12-05T12:00:00Z",
+    "title": "Example recovery note",
+    "text": "Demo only: a quiet recovery-day reminder from your coach. This example has no voice recording.",
+    "kind": "restDay",
+    "moment": "recovery",
+    "runID": null,
+    "audioID": null,
+    "validFrom": null,
+    "expiresAt": null
+  },
+  "audio": []
+}

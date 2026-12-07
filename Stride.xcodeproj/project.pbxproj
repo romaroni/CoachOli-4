@@ -1,0 +1,780 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00FE87CFFF873032D10B4738 /* StrideLiveActivity.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = D1FC3980C62A8D20F6C0FFF0 /* StrideLiveActivity.appex */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		02ABFFF55BAB07486B7E03B1 /* HealthHistoryViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6FC0B070665F2353749F084 /* HealthHistoryViews.swift */; };
+		035AE454E78A66DB8630A00C /* InterfaceComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8252CC59B7584619D8718AE9 /* InterfaceComponents.swift */; };
+		13173307F7C863B8DBA9BC04 /* StrideApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9C01121397E981BEB21C7D7 /* StrideApp.swift */; };
+		17CCE3610E9296A21568B5FE /* CalendarMonth.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82B73FA0F571D12F26734A9B /* CalendarMonth.swift */; };
+		19CADB8C090D4EFA8C98DF91 /* DashboardData.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2D1895B7A111723F9A13B9E /* DashboardData.swift */; };
+		1D4C232C191BEA9DAEA84F8C /* TrainingMetrics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34751055B345B4CC200B275F /* TrainingMetrics.swift */; };
+		1E48DB1AE73A4A269376B71B /* WorkoutService.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBE55E22173893EB54379265 /* WorkoutService.swift */; };
+		2217DDDFA62674B0852337F2 /* RunScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53CE29BCF172EA61B4EEE3C4 /* RunScreen.swift */; };
+		2D036D2E68DA9B2C5DAAAB01 /* RunLiveActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5E06DACC76D9B100C16626C /* RunLiveActivity.swift */; };
+		3173B7B1ED9278E96C8D195A /* CoachCopyRotation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 438A42D4C0F0A7D483584DCE /* CoachCopyRotation.swift */; };
+		32C1168E7F9D5F41A9B02432 /* PackageImporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7519B6F8075359CA6292DC3 /* PackageImporter.swift */; };
+		3A827E272D9A5B799E1CEBAE /* SessionProgress.swift in Sources */ = {isa = PBXBuildFile; fileRef = D93F9BBA3F39C16C2F4AF5B9 /* SessionProgress.swift */; };
+		3AFDC97D2B9A187F6D64BD9C /* WatchLinkClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9189A371F6D416258E0C550 /* WatchLinkClient.swift */; };
+		3C350597E6F2B88F772573FA /* OliviaTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01A3EDE88E5839B0AF064ABF /* OliviaTheme.swift */; };
+		3F6954A15A2F75EC9163489D /* CoachCopy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15923C882A827F534FA4A578 /* CoachCopy.swift */; };
+		44D2245D5CB66351D0352CC2 /* HeartRateStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA3681F913E6BDB37BE57737 /* HeartRateStatus.swift */; };
+		47BA659A901B05B9656714FA /* PlanViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCEEB38DF56B16D43FB6030A /* PlanViews.swift */; };
+		4B160F76C8C9439388540060 /* HealthHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54641093F40A7708369BD39A /* HealthHistory.swift */; };
+		59D81D393E9EBC6195D630E1 /* WatchBackgroundTasks.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB4F2F7D1776F0D08A42C1CD /* WatchBackgroundTasks.swift */; };
+		5BB9814CA20FE2D4EEB78806 /* CoachReviewViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6D9AA5912F89272E259F5E5 /* CoachReviewViews.swift */; };
+		633C6781ECDC2876CADF8832 /* CoachMomentViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = A81030366A427EE44F3BC20E /* CoachMomentViews.swift */; };
+		6B04C48C06776A98123B3EF7 /* SettingsAndOliviaViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EB76322DDA5FB376ECB8972 /* SettingsAndOliviaViews.swift */; };
+		716E9590E60B3AFA6E62BF18 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2AA48E1CDF3AB390A9496BB3 /* Assets.xcassets */; };
+		777ABB21495EE391DE528190 /* WatchProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCEE104233F2361CCAF5859E /* WatchProtocol.swift */; };
+		7A7F5539A4A3D023579097B5 /* CoachMessageSchema.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BF7F748518D18EAA64BD91A /* CoachMessageSchema.swift */; };
+		871B166F1E408EECC7976690 /* ReportedRunViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDC241BA6F582C6416097184 /* ReportedRunViews.swift */; };
+		88BB4C72D32AE5A97B214B48 /* PlanSchema.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69891CE8BCF7807DE80CCE49 /* PlanSchema.swift */; };
+		894F4831DF0087088B72C381 /* RunActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0D70424E6E8B40BD2C0061B /* RunActivityAttributes.swift */; };
+		8C89A0EC42FDEF3E7BEB8C93 /* StrideLiveActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = F336817AAB95982568C2321C /* StrideLiveActivity.swift */; };
+		8DAEA6A3A34B7B9C8E55EB45 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB05C6D11C373A3414ABC463 /* Models.swift */; };
+		A01A5D4E854903BA2F5BC93B /* HeartRateTransfer.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE9142AB5A206B2445BA1093 /* HeartRateTransfer.swift */; };
+		AC9F397199DCC91A5859CF9F /* PhoneWatchLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B30A7AB2BE4C5BFBF27BBFC /* PhoneWatchLink.swift */; };
+		AF2356975F9120D39BA867C2 /* StrideWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 46E395B80DBC3E8C6239F6AD /* StrideWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		CB88502DFAF5F36D7DED0F29 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCB286A769FDEF5BFF58FF77 /* RootView.swift */; };
+		CD340DDDE8748FD177EC1229 /* RunRoute.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3EE6CB7CA64F16BF7AA109E /* RunRoute.swift */; };
+		D6751137681004ABC786851F /* AudioService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 062F43B419DB09048D6DD0C6 /* AudioService.swift */; };
+		D94005FEF0B8A231A404708F /* HeartRateTransfer.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE9142AB5A206B2445BA1093 /* HeartRateTransfer.swift */; };
+		DA200C69CF3AB8094444CCE1 /* HealthHistoryImporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = C20457CE659105F636CA3B2E /* HealthHistoryImporter.swift */; };
+		DA7A2E596FF4655A9A6FA5FC /* AudioAndAgentViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E30A48318D6A7AB1D6BCE84 /* AudioAndAgentViews.swift */; };
+		DE0B21265D985D0A0395BB4C /* RunPresentation.swift in Sources */ = {isa = PBXBuildFile; fileRef = F16F766A362C5ACF489163FA /* RunPresentation.swift */; };
+		DEC58EEAE651DDE28027A79C /* CoachMedia.swift in Sources */ = {isa = PBXBuildFile; fileRef = 990B0CC1055CE5202D076588 /* CoachMedia.swift */; };
+		DEDD0AA75FC161E40B3FD2C8 /* WatchProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCEE104233F2361CCAF5859E /* WatchProtocol.swift */; };
+		E1A18944266DEA3BE8DAE384 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F376265D92D913AA46A0592A /* Assets.xcassets */; };
+		E3B27A4C777A8BB37CA28463 /* SessionPackage.swift in Sources */ = {isa = PBXBuildFile; fileRef = E391474C49D3B4AD3D53FD98 /* SessionPackage.swift */; };
+		E555D15E2337D9C1A0C517E4 /* WatchHeartRateOutbox.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D5AAA7F2ECD7713BE3B5B88 /* WatchHeartRateOutbox.swift */; };
+		E6E8C48556ABF0904D6293AE /* ScheduledRunCalendar.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0AC16996D6B4C23160F4FEA /* ScheduledRunCalendar.swift */; };
+		E900155F3A33335BF18698F2 /* CoachReview.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4FFDA6EAF8BA0E2269D557F /* CoachReview.swift */; };
+		EA3DB05F8727FC86545B8EE1 /* ReportedRun.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1079D42B7CB987A5102A7426 /* ReportedRun.swift */; };
+		EAAFB2E60E1B2D3376F12F91 /* WatchHeartRateMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1D900DA007132888737D9E7 /* WatchHeartRateMonitor.swift */; };
+		EBC31460FE4754E1524F3980 /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9687959E031C2D1B83733C0 /* AppStore.swift */; };
+		ECAAABC05038BE69417C2CE7 /* StrideWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78CB641FBA71FB4875C99A56 /* StrideWatchApp.swift */; };
+		EEE6BFD3AE96F898588FDA4F /* TodayDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA53643A4AC71F5B17244191 /* TodayDashboardView.swift */; };
+		F234FAADFC0F18E9E13F2130 /* SessionRunner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4107758A84BDB5BD29A23CFE /* SessionRunner.swift */; };
+		F489FB6DC01001A3D1D67DD8 /* SessionAudioView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C6107963054147A11A18FC2 /* SessionAudioView.swift */; };
+		F7864D729D0313C7D71FD00E /* RunRouteViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD83C78340528FB623051C7B /* RunRouteViews.swift */; };
+		F8BEC16D33D873F25F06EA5B /* CoachMessageImporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09E85515F60F2D0B86B49569 /* CoachMessageImporter.swift */; };
+		F8D74E2831D0DD25EAD5789C /* RunActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0D70424E6E8B40BD2C0061B /* RunActivityAttributes.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		8ABFEA6B9B4BC457E17B0C30 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 272E4FF2261F67D150098B86;
+			remoteInfo = StrideWatch;
+		};
+		937A01D863611CD7A85B6FE9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FAD79F600E79F84B420BD567;
+			remoteInfo = StrideLiveActivity;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		0E58D8A63A91798B77524488 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				00FE87CFFF873032D10B4738 /* StrideLiveActivity.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5CA1F7AE45E4A661224F7DC5 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				AF2356975F9120D39BA867C2 /* StrideWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		01A3EDE88E5839B0AF064ABF /* OliviaTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OliviaTheme.swift; sourceTree = "<group>"; };
+		062F43B419DB09048D6DD0C6 /* AudioService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioService.swift; sourceTree = "<group>"; };
+		09E85515F60F2D0B86B49569 /* CoachMessageImporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoachMessageImporter.swift; sourceTree = "<group>"; };
+		1079D42B7CB987A5102A7426 /* ReportedRun.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportedRun.swift; sourceTree = "<group>"; };
+		14B14A335565559C9B591EBC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		15923C882A827F534FA4A578 /* CoachCopy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoachCopy.swift; sourceTree = "<group>"; };
+		1D57AE281EC8D5C511C3541A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		1E30A48318D6A7AB1D6BCE84 /* AudioAndAgentViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioAndAgentViews.swift; sourceTree = "<group>"; };
+		2AA48E1CDF3AB390A9496BB3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		2C6107963054147A11A18FC2 /* SessionAudioView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionAudioView.swift; sourceTree = "<group>"; };
+		2D5AAA7F2ECD7713BE3B5B88 /* WatchHeartRateOutbox.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchHeartRateOutbox.swift; sourceTree = "<group>"; };
+		34751055B345B4CC200B275F /* TrainingMetrics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingMetrics.swift; sourceTree = "<group>"; };
+		38A007151ABE87CC01A5B6E9 /* Stride.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Stride.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4107758A84BDB5BD29A23CFE /* SessionRunner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionRunner.swift; sourceTree = "<group>"; };
+		438A42D4C0F0A7D483584DCE /* CoachCopyRotation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoachCopyRotation.swift; sourceTree = "<group>"; };
+		46E395B80DBC3E8C6239F6AD /* StrideWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StrideWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		53CE29BCF172EA61B4EEE3C4 /* RunScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunScreen.swift; sourceTree = "<group>"; };
+		54641093F40A7708369BD39A /* HealthHistory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthHistory.swift; sourceTree = "<group>"; };
+		5EB76322DDA5FB376ECB8972 /* SettingsAndOliviaViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsAndOliviaViews.swift; sourceTree = "<group>"; };
+		69891CE8BCF7807DE80CCE49 /* PlanSchema.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanSchema.swift; sourceTree = "<group>"; };
+		6B30A7AB2BE4C5BFBF27BBFC /* PhoneWatchLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneWatchLink.swift; sourceTree = "<group>"; };
+		71144BFC4600AC8A85ECEAB7 /* Config.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config.xcconfig; sourceTree = "<group>"; };
+		78CB641FBA71FB4875C99A56 /* StrideWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StrideWatchApp.swift; sourceTree = "<group>"; };
+		80C1479E0468EF2210D098DD /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		8252CC59B7584619D8718AE9 /* InterfaceComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InterfaceComponents.swift; sourceTree = "<group>"; };
+		82B73FA0F571D12F26734A9B /* CalendarMonth.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarMonth.swift; sourceTree = "<group>"; };
+		8BF7F748518D18EAA64BD91A /* CoachMessageSchema.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoachMessageSchema.swift; sourceTree = "<group>"; };
+		990B0CC1055CE5202D076588 /* CoachMedia.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoachMedia.swift; sourceTree = "<group>"; };
+		A6D9AA5912F89272E259F5E5 /* CoachReviewViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoachReviewViews.swift; sourceTree = "<group>"; };
+		A81030366A427EE44F3BC20E /* CoachMomentViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoachMomentViews.swift; sourceTree = "<group>"; };
+		A9C01121397E981BEB21C7D7 /* StrideApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StrideApp.swift; sourceTree = "<group>"; };
+		AD83C78340528FB623051C7B /* RunRouteViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunRouteViews.swift; sourceTree = "<group>"; };
+		AE9142AB5A206B2445BA1093 /* HeartRateTransfer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeartRateTransfer.swift; sourceTree = "<group>"; };
+		B0D70424E6E8B40BD2C0061B /* RunActivityAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunActivityAttributes.swift; sourceTree = "<group>"; };
+		B9189A371F6D416258E0C550 /* WatchLinkClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchLinkClient.swift; sourceTree = "<group>"; };
+		BB05C6D11C373A3414ABC463 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		BCB286A769FDEF5BFF58FF77 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		BDC241BA6F582C6416097184 /* ReportedRunViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportedRunViews.swift; sourceTree = "<group>"; };
+		C20457CE659105F636CA3B2E /* HealthHistoryImporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthHistoryImporter.swift; sourceTree = "<group>"; };
+		C5E06DACC76D9B100C16626C /* RunLiveActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunLiveActivity.swift; sourceTree = "<group>"; };
+		C8D40EA0DF4370B033CECD0D /* Stride.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Stride.entitlements; sourceTree = "<group>"; };
+		D0AC16996D6B4C23160F4FEA /* ScheduledRunCalendar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduledRunCalendar.swift; sourceTree = "<group>"; };
+		D1FC3980C62A8D20F6C0FFF0 /* StrideLiveActivity.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = StrideLiveActivity.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		D2D1895B7A111723F9A13B9E /* DashboardData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardData.swift; sourceTree = "<group>"; };
+		D3EE6CB7CA64F16BF7AA109E /* RunRoute.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunRoute.swift; sourceTree = "<group>"; };
+		D43FC57C8782A8459FD0C3FC /* StrideWatch.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = StrideWatch.entitlements; sourceTree = "<group>"; };
+		D93F9BBA3F39C16C2F4AF5B9 /* SessionProgress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionProgress.swift; sourceTree = "<group>"; };
+		DBE55E22173893EB54379265 /* WorkoutService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutService.swift; sourceTree = "<group>"; };
+		DCEE104233F2361CCAF5859E /* WatchProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchProtocol.swift; sourceTree = "<group>"; };
+		E391474C49D3B4AD3D53FD98 /* SessionPackage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionPackage.swift; sourceTree = "<group>"; };
+		E6FC0B070665F2353749F084 /* HealthHistoryViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthHistoryViews.swift; sourceTree = "<group>"; };
+		EA3681F913E6BDB37BE57737 /* HeartRateStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeartRateStatus.swift; sourceTree = "<group>"; };
+		F16F766A362C5ACF489163FA /* RunPresentation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunPresentation.swift; sourceTree = "<group>"; };
+		F1D900DA007132888737D9E7 /* WatchHeartRateMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchHeartRateMonitor.swift; sourceTree = "<group>"; };
+		F336817AAB95982568C2321C /* StrideLiveActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StrideLiveActivity.swift; sourceTree = "<group>"; };
+		F376265D92D913AA46A0592A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F4FFDA6EAF8BA0E2269D557F /* CoachReview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoachReview.swift; sourceTree = "<group>"; };
+		F7519B6F8075359CA6292DC3 /* PackageImporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PackageImporter.swift; sourceTree = "<group>"; };
+		F9687959E031C2D1B83733C0 /* AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStore.swift; sourceTree = "<group>"; };
+		FA53643A4AC71F5B17244191 /* TodayDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayDashboardView.swift; sourceTree = "<group>"; };
+		FB4F2F7D1776F0D08A42C1CD /* WatchBackgroundTasks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchBackgroundTasks.swift; sourceTree = "<group>"; };
+		FCEEB38DF56B16D43FB6030A /* PlanViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanViews.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		112482586DC9325ECD958FF1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2E49CAC89760EF85631CE6A9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7561BFB015D8F536760CB671 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3C3B0F03DC089F93B8457928 /* Stride */ = {
+			isa = PBXGroup;
+			children = (
+				A9C01121397E981BEB21C7D7 /* StrideApp.swift */,
+				410188F9DC6E499FEC68BCF6 /* Core */,
+				6EE67047A4B2648DDBB08231 /* Services */,
+				C0E2252AFA1180F1B1FAB825 /* UI */,
+				80C1479E0468EF2210D098DD /* Info.plist */,
+				C8D40EA0DF4370B033CECD0D /* Stride.entitlements */,
+				2AA48E1CDF3AB390A9496BB3 /* Assets.xcassets */,
+			);
+			path = Stride;
+			sourceTree = "<group>";
+		};
+		410188F9DC6E499FEC68BCF6 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				82B73FA0F571D12F26734A9B /* CalendarMonth.swift */,
+				15923C882A827F534FA4A578 /* CoachCopy.swift */,
+				990B0CC1055CE5202D076588 /* CoachMedia.swift */,
+				8BF7F748518D18EAA64BD91A /* CoachMessageSchema.swift */,
+				F4FFDA6EAF8BA0E2269D557F /* CoachReview.swift */,
+				D2D1895B7A111723F9A13B9E /* DashboardData.swift */,
+				54641093F40A7708369BD39A /* HealthHistory.swift */,
+				EA3681F913E6BDB37BE57737 /* HeartRateStatus.swift */,
+				AE9142AB5A206B2445BA1093 /* HeartRateTransfer.swift */,
+				BB05C6D11C373A3414ABC463 /* Models.swift */,
+				69891CE8BCF7807DE80CCE49 /* PlanSchema.swift */,
+				1079D42B7CB987A5102A7426 /* ReportedRun.swift */,
+				F16F766A362C5ACF489163FA /* RunPresentation.swift */,
+				D3EE6CB7CA64F16BF7AA109E /* RunRoute.swift */,
+				E391474C49D3B4AD3D53FD98 /* SessionPackage.swift */,
+				D93F9BBA3F39C16C2F4AF5B9 /* SessionProgress.swift */,
+				34751055B345B4CC200B275F /* TrainingMetrics.swift */,
+				DCEE104233F2361CCAF5859E /* WatchProtocol.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		6EE67047A4B2648DDBB08231 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				F9687959E031C2D1B83733C0 /* AppStore.swift */,
+				062F43B419DB09048D6DD0C6 /* AudioService.swift */,
+				438A42D4C0F0A7D483584DCE /* CoachCopyRotation.swift */,
+				09E85515F60F2D0B86B49569 /* CoachMessageImporter.swift */,
+				C20457CE659105F636CA3B2E /* HealthHistoryImporter.swift */,
+				F7519B6F8075359CA6292DC3 /* PackageImporter.swift */,
+				6B30A7AB2BE4C5BFBF27BBFC /* PhoneWatchLink.swift */,
+				B0D70424E6E8B40BD2C0061B /* RunActivityAttributes.swift */,
+				C5E06DACC76D9B100C16626C /* RunLiveActivity.swift */,
+				4107758A84BDB5BD29A23CFE /* SessionRunner.swift */,
+				DBE55E22173893EB54379265 /* WorkoutService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		9A9EF54833B45752B2579676 /* LiveActivity */ = {
+			isa = PBXGroup;
+			children = (
+				F336817AAB95982568C2321C /* StrideLiveActivity.swift */,
+				14B14A335565559C9B591EBC /* Info.plist */,
+			);
+			path = LiveActivity;
+			sourceTree = "<group>";
+		};
+		B28B7AF69320201D1CF206EB = {
+			isa = PBXGroup;
+			children = (
+				3C3B0F03DC089F93B8457928 /* Stride */,
+				ECCA59E2D8E99DF6684B6C95 /* WatchApp */,
+				71144BFC4600AC8A85ECEAB7 /* Config.xcconfig */,
+				FBDC4F23F93125BBEEAE800C /* Products */,
+				9A9EF54833B45752B2579676 /* LiveActivity */,
+			);
+			sourceTree = "<group>";
+		};
+		C0E2252AFA1180F1B1FAB825 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				1E30A48318D6A7AB1D6BCE84 /* AudioAndAgentViews.swift */,
+				A81030366A427EE44F3BC20E /* CoachMomentViews.swift */,
+				A6D9AA5912F89272E259F5E5 /* CoachReviewViews.swift */,
+				E6FC0B070665F2353749F084 /* HealthHistoryViews.swift */,
+				8252CC59B7584619D8718AE9 /* InterfaceComponents.swift */,
+				01A3EDE88E5839B0AF064ABF /* OliviaTheme.swift */,
+				FCEEB38DF56B16D43FB6030A /* PlanViews.swift */,
+				BDC241BA6F582C6416097184 /* ReportedRunViews.swift */,
+				BCB286A769FDEF5BFF58FF77 /* RootView.swift */,
+				AD83C78340528FB623051C7B /* RunRouteViews.swift */,
+				53CE29BCF172EA61B4EEE3C4 /* RunScreen.swift */,
+				D0AC16996D6B4C23160F4FEA /* ScheduledRunCalendar.swift */,
+				2C6107963054147A11A18FC2 /* SessionAudioView.swift */,
+				5EB76322DDA5FB376ECB8972 /* SettingsAndOliviaViews.swift */,
+				FA53643A4AC71F5B17244191 /* TodayDashboardView.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		ECCA59E2D8E99DF6684B6C95 /* WatchApp */ = {
+			isa = PBXGroup;
+			children = (
+				78CB641FBA71FB4875C99A56 /* StrideWatchApp.swift */,
+				FB4F2F7D1776F0D08A42C1CD /* WatchBackgroundTasks.swift */,
+				F1D900DA007132888737D9E7 /* WatchHeartRateMonitor.swift */,
+				2D5AAA7F2ECD7713BE3B5B88 /* WatchHeartRateOutbox.swift */,
+				B9189A371F6D416258E0C550 /* WatchLinkClient.swift */,
+				F376265D92D913AA46A0592A /* Assets.xcassets */,
+				1D57AE281EC8D5C511C3541A /* Info.plist */,
+				D43FC57C8782A8459FD0C3FC /* StrideWatch.entitlements */,
+			);
+			path = WatchApp;
+			sourceTree = "<group>";
+		};
+		FBDC4F23F93125BBEEAE800C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				38A007151ABE87CC01A5B6E9 /* Stride.app */,
+				46E395B80DBC3E8C6239F6AD /* StrideWatch.app */,
+				D1FC3980C62A8D20F6C0FFF0 /* StrideLiveActivity.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0E8A3AD980EC179856012B7E /* Stride */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7DE97F2CECB2601227982F09 /* Build configuration list for PBXNativeTarget "Stride" */;
+			buildPhases = (
+				BCE16DD0260827ECF338C787 /* Sources */,
+				7561BFB015D8F536760CB671 /* Frameworks */,
+				0189424A5A60FED329FA868E /* Resources */,
+				5CA1F7AE45E4A661224F7DC5 /* Embed Watch Content */,
+				0E58D8A63A91798B77524488 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				07146420475A49F0CF3E498C /* PBXTargetDependency */,
+				A9181351A1FEE60D4A78323F /* PBXTargetDependency */,
+			);
+			name = Stride;
+			productName = Stride;
+			productReference = 38A007151ABE87CC01A5B6E9 /* Stride.app */;
+			productType = "com.apple.product-type.application";
+		};
+		272E4FF2261F67D150098B86 /* StrideWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FC063A2B53F7E5C751EC15A7 /* Build configuration list for PBXNativeTarget "StrideWatch" */;
+			buildPhases = (
+				39DF4478C8DF429376DD7156 /* Sources */,
+				2E49CAC89760EF85631CE6A9 /* Frameworks */,
+				48F2E75E9A1B15CFA64F60BC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = StrideWatch;
+			productName = StrideWatch;
+			productReference = 46E395B80DBC3E8C6239F6AD /* StrideWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		FAD79F600E79F84B420BD567 /* StrideLiveActivity */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 91F11B0BFBBBE4BF09EA8F48 /* Build configuration list for PBXNativeTarget "StrideLiveActivity" */;
+			buildPhases = (
+				82CE34952E166218838BE670 /* Sources */,
+				112482586DC9325ECD958FF1 /* Frameworks */,
+				2093904A82FF706A79646301 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = StrideLiveActivity;
+			productName = StrideLiveActivity;
+			productReference = D1FC3980C62A8D20F6C0FFF0 /* StrideLiveActivity.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		98F54143AB4E86B28C3AFEE0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					0E8A3AD980EC179856012B7E = {
+						SystemCapabilities = {
+							com.apple.HealthKit = {
+								enabled = 1;
+							};
+						};
+					};
+					272E4FF2261F67D150098B86 = {
+						SystemCapabilities = {
+							com.apple.HealthKit = {
+								enabled = 1;
+							};
+						};
+					};
+				};
+			};
+			buildConfigurationList = 6650A2B5E24FA7522CE6B81C /* Build configuration list for PBXProject "Stride" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B28B7AF69320201D1CF206EB;
+			productRefGroup = FBDC4F23F93125BBEEAE800C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0E8A3AD980EC179856012B7E /* Stride */,
+				272E4FF2261F67D150098B86 /* StrideWatch */,
+				FAD79F600E79F84B420BD567 /* StrideLiveActivity */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0189424A5A60FED329FA868E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				716E9590E60B3AFA6E62BF18 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2093904A82FF706A79646301 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		48F2E75E9A1B15CFA64F60BC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E1A18944266DEA3BE8DAE384 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		39DF4478C8DF429376DD7156 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ECAAABC05038BE69417C2CE7 /* StrideWatchApp.swift in Sources */,
+				59D81D393E9EBC6195D630E1 /* WatchBackgroundTasks.swift in Sources */,
+				EAAFB2E60E1B2D3376F12F91 /* WatchHeartRateMonitor.swift in Sources */,
+				E555D15E2337D9C1A0C517E4 /* WatchHeartRateOutbox.swift in Sources */,
+				3AFDC97D2B9A187F6D64BD9C /* WatchLinkClient.swift in Sources */,
+				777ABB21495EE391DE528190 /* WatchProtocol.swift in Sources */,
+				D94005FEF0B8A231A404708F /* HeartRateTransfer.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		82CE34952E166218838BE670 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8C89A0EC42FDEF3E7BEB8C93 /* StrideLiveActivity.swift in Sources */,
+				F8D74E2831D0DD25EAD5789C /* RunActivityAttributes.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BCE16DD0260827ECF338C787 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				17CCE3610E9296A21568B5FE /* CalendarMonth.swift in Sources */,
+				3F6954A15A2F75EC9163489D /* CoachCopy.swift in Sources */,
+				DEC58EEAE651DDE28027A79C /* CoachMedia.swift in Sources */,
+				7A7F5539A4A3D023579097B5 /* CoachMessageSchema.swift in Sources */,
+				E900155F3A33335BF18698F2 /* CoachReview.swift in Sources */,
+				19CADB8C090D4EFA8C98DF91 /* DashboardData.swift in Sources */,
+				4B160F76C8C9439388540060 /* HealthHistory.swift in Sources */,
+				44D2245D5CB66351D0352CC2 /* HeartRateStatus.swift in Sources */,
+				A01A5D4E854903BA2F5BC93B /* HeartRateTransfer.swift in Sources */,
+				8DAEA6A3A34B7B9C8E55EB45 /* Models.swift in Sources */,
+				88BB4C72D32AE5A97B214B48 /* PlanSchema.swift in Sources */,
+				EA3DB05F8727FC86545B8EE1 /* ReportedRun.swift in Sources */,
+				DE0B21265D985D0A0395BB4C /* RunPresentation.swift in Sources */,
+				CD340DDDE8748FD177EC1229 /* RunRoute.swift in Sources */,
+				E3B27A4C777A8BB37CA28463 /* SessionPackage.swift in Sources */,
+				3A827E272D9A5B799E1CEBAE /* SessionProgress.swift in Sources */,
+				1D4C232C191BEA9DAEA84F8C /* TrainingMetrics.swift in Sources */,
+				DEDD0AA75FC161E40B3FD2C8 /* WatchProtocol.swift in Sources */,
+				EBC31460FE4754E1524F3980 /* AppStore.swift in Sources */,
+				D6751137681004ABC786851F /* AudioService.swift in Sources */,
+				3173B7B1ED9278E96C8D195A /* CoachCopyRotation.swift in Sources */,
+				F8BEC16D33D873F25F06EA5B /* CoachMessageImporter.swift in Sources */,
+				DA200C69CF3AB8094444CCE1 /* HealthHistoryImporter.swift in Sources */,
+				32C1168E7F9D5F41A9B02432 /* PackageImporter.swift in Sources */,
+				AC9F397199DCC91A5859CF9F /* PhoneWatchLink.swift in Sources */,
+				894F4831DF0087088B72C381 /* RunActivityAttributes.swift in Sources */,
+				2D036D2E68DA9B2C5DAAAB01 /* RunLiveActivity.swift in Sources */,
+				F234FAADFC0F18E9E13F2130 /* SessionRunner.swift in Sources */,
+				1E48DB1AE73A4A269376B71B /* WorkoutService.swift in Sources */,
+				DA7A2E596FF4655A9A6FA5FC /* AudioAndAgentViews.swift in Sources */,
+				633C6781ECDC2876CADF8832 /* CoachMomentViews.swift in Sources */,
+				5BB9814CA20FE2D4EEB78806 /* CoachReviewViews.swift in Sources */,
+				02ABFFF55BAB07486B7E03B1 /* HealthHistoryViews.swift in Sources */,
+				035AE454E78A66DB8630A00C /* InterfaceComponents.swift in Sources */,
+				3C350597E6F2B88F772573FA /* OliviaTheme.swift in Sources */,
+				47BA659A901B05B9656714FA /* PlanViews.swift in Sources */,
+				871B166F1E408EECC7976690 /* ReportedRunViews.swift in Sources */,
+				CB88502DFAF5F36D7DED0F29 /* RootView.swift in Sources */,
+				F7864D729D0313C7D71FD00E /* RunRouteViews.swift in Sources */,
+				2217DDDFA62674B0852337F2 /* RunScreen.swift in Sources */,
+				E6E8C48556ABF0904D6293AE /* ScheduledRunCalendar.swift in Sources */,
+				F489FB6DC01001A3D1D67DD8 /* SessionAudioView.swift in Sources */,
+				6B04C48C06776A98123B3EF7 /* SettingsAndOliviaViews.swift in Sources */,
+				EEE6BFD3AE96F898588FDA4F /* TodayDashboardView.swift in Sources */,
+				13173307F7C863B8DBA9BC04 /* StrideApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		07146420475A49F0CF3E498C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 272E4FF2261F67D150098B86 /* StrideWatch */;
+			targetProxy = 8ABFEA6B9B4BC457E17B0C30 /* PBXContainerItemProxy */;
+		};
+		A9181351A1FEE60D4A78323F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FAD79F600E79F84B420BD567 /* StrideLiveActivity */;
+			targetProxy = 937A01D863611CD7A85B6FE9 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		5283471FF90C511CFE244FFF /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 71144BFC4600AC8A85ECEAB7 /* Config.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		59E1BEE911F66DA37FEBACDC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Stride/Stride.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 24;
+				DEVELOPMENT_TEAM = 5SZPFW9D44;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Stride/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Coach Oli";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.14.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lz",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(STRIDE_BUNDLE_IDENTIFIER)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_INCLUDE_PATHS = "$(SRCROOT)/Support/CZlib";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		731F32BAF2A7FB45D0AF0ED2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 24;
+				DEVELOPMENT_TEAM = 5SZPFW9D44;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LiveActivity/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Coach Oli Run";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 0.14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(STRIDE_BUNDLE_IDENTIFIER).liveactivity";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		AB52CB08E0FDF02BF6C67C33 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 71144BFC4600AC8A85ECEAB7 /* Config.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		D8298818B7734E0834D62B26 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 24;
+				DEVELOPMENT_TEAM = 5SZPFW9D44;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LiveActivity/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Coach Oli Run";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 0.14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(STRIDE_BUNDLE_IDENTIFIER).liveactivity";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		F4C425279CD5DDD18FD6DC6D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Stride/Stride.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 24;
+				DEVELOPMENT_TEAM = 5SZPFW9D44;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Stride/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Coach Oli";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.14.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lz",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(STRIDE_BUNDLE_IDENTIFIER)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_INCLUDE_PATHS = "$(SRCROOT)/Support/CZlib";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		FD0137A78D37DA3A0CCCA457 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = WatchApp/StrideWatch.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 24;
+				DEVELOPMENT_TEAM = 5SZPFW9D44;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WatchApp/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Coach Oli";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(STRIDE_BUNDLE_IDENTIFIER).watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Release;
+		};
+		FD602AF380113441317C20D4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = WatchApp/StrideWatch.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 24;
+				DEVELOPMENT_TEAM = 5SZPFW9D44;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WatchApp/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Coach Oli";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(STRIDE_BUNDLE_IDENTIFIER).watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6650A2B5E24FA7522CE6B81C /* Build configuration list for PBXProject "Stride" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AB52CB08E0FDF02BF6C67C33 /* Debug */,
+				5283471FF90C511CFE244FFF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7DE97F2CECB2601227982F09 /* Build configuration list for PBXNativeTarget "Stride" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				59E1BEE911F66DA37FEBACDC /* Debug */,
+				F4C425279CD5DDD18FD6DC6D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		91F11B0BFBBBE4BF09EA8F48 /* Build configuration list for PBXNativeTarget "StrideLiveActivity" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				731F32BAF2A7FB45D0AF0ED2 /* Debug */,
+				D8298818B7734E0834D62B26 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FC063A2B53F7E5C751EC15A7 /* Build configuration list for PBXNativeTarget "StrideWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FD602AF380113441317C20D4 /* Debug */,
+				FD0137A78D37DA3A0CCCA457 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+}
